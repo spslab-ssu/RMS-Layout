@@ -20,14 +20,24 @@ sys.path.insert(0, str(REPO))
 CELL = sys.argv[1]
 MODES = sys.argv[2].split(",") if len(sys.argv) > 2 and sys.argv[2] else ["off", "joint"]
 TIME = float(sys.argv[3]) if len(sys.argv) > 3 else 1e9
+THREADS = int(sys.argv[4]) if len(sys.argv) > 4 else None     # 동시에 2개 돌릴 때 8
 
 sys.argv = ["campaign_run.py", "unused.json", "600"]   # campaign_run 은 import 시 argv 를 읽는다
 from scratchpad import campaign_run  # noqa: E402
 from scratchpad import milp_adaptive_flat as engine_z  # noqa: E402
 sys.argv = ["low16_run.py"]                            # low16_run 도 import 시 argv(HOURS) 를 읽는다
-from scratchpad.low16_run import MOVE, OUT, RESULTS, log, save  # noqa: E402  (warm start 패치도 함께 적용됨)
+from scratchpad.low16_run import MOVE, OUT, RESULTS, log  # noqa: E402  (warm start 패치도 함께 적용됨)
 from Src.data import load_instance  # noqa: E402
 from Src.output import save_solution  # noqa: E402
+
+if CELL.startswith("P1X_"):                             # 1부품 탐색 셀은 p1_explore.py 결과 파일에 있다
+    RESULTS = OUT / "p1_explore.json"
+
+
+def save(sid, row):
+    allr = json.loads(RESULTS.read_text(encoding="utf-8"))
+    allr[sid] = row
+    RESULTS.write_text(json.dumps(allr, ensure_ascii=False, indent=1, default=str), encoding="utf-8")
 
 
 def best(row, mode, key, fn):
@@ -56,6 +66,8 @@ def main():
         sh.WARM_START_DIR = warm if warm.exists() else None
         (cell / ("%s_inc" % tag)).mkdir(parents=True, exist_ok=True)
         sh.GUROBI_PARAMS["SolFiles"] = str(cell / ("%s_inc" % tag) / "inc")
+        if THREADS:
+            sh.GUROBI_PARAMS["Threads"] = THREADS
         log("%s %s 시작: warm=%s, 시간제한 %.0f초, MIPFocus 2" % (CELL, tag, warm.name if warm.exists() else None, TIME))
         t0 = time.time()
         sol = engine_z.solve_milp(load_instance(sh), sh)
