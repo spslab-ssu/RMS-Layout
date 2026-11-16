@@ -1,0 +1,4 @@
+part,period1,period2,period3,period4,operation_sequence
+A,30,20,10,0,2>9>19
+B,15,15,15,15,2>1>17
+C,0,10,20,30,2>16>8>12
