@@ -1,0 +1,97 @@
+
+\begin{aligned}
+P &: RMT를 \ 설치할 \ 수 \ 있는 \ 모든 위치의 집합\\
+J &: 가능한 \ 모든\ RMT\  configuration의 \ 집합\\
+L &:필요한 \ 모든 \ 생산 \ 공정(operation)의 \ 집합\\
+T &: 생산 \ 기간의 \ 집합
+\\
+F &: 가능한 \ configuration - operation \ pair 의\  집합
+\\
+A &: operation간 \ 순서를 \ 나타내는 \ 
+ arc의 \ 집합 
+\\
+Z &: \text{network transition arc 집합}\\
+E &: \text{sink arc 집합}
+\end{aligned}
+
+
+\begin{aligned}
+p,q &\in P : \text{location index}\\
+j,k &\in J : \text{configuration index}\\
+l,m &\in L : \text{machine state의 operation index}\\
+a,b &\in L : \text{operation sequence의 operation index}\\
+t &\in T : \text{period index}
+\end{aligned}
+
+
+\begin{aligned}
+
+C_j &: configuration \ j를 \ 가진 \ RMT \ 구매 비용\\
+R_{jk} &: RMT \ configuration을 \ j에서 \ k로 \ 변경하는 \ 비용\\
+B_{jl} &: configuration을 \ j가 \ operation \ l을 \ 수행할때 \ 생산률
+\\
+D_{pq} &:위치 \ p와 \ q \ 사이의 \ 거리
+\\
+h &: 단위거리당 \ MHC \\
+
+Q_{abt} &: period \ t의 operation \ arc (a,b)의 
+ \ flow \ demand \\ 
+
+\end{aligned}
+
+\begin{aligned}
+x_{pjl} &\in \{0,1\}: \text{location } p \text{에 configuration } j \text{를 구매하고 operation } l \text{로 시작하면 1}\\
+s_{pjlt} &\in \{0,1\}: \text{period } t \text{에 location } p \text{에서 configuration } j \text{가 operation } l \text{을 수행하면 1}\\
+z_{ptjlkm} &\in \{0,1\}: \text{period } t-1 \text{의 state } (j,l) \text{이 period } t \text{의 state } (k,m) \text{으로 전이되면 1}\\
+e_{pjl} &\in \{0,1\}: \text{마지막 period 이후 state } (j,l) \text{이 sink로 종료되면 1}\\
+
+\end{aligned}
+
+\begin{aligned}
+v_{plt} &\ge 0: \text{period } t \text{에 location } p \text{에서 operation } l \text{을 처리한 양}\\
+f_{paqbt} &\ge 0: \text{period } t \text{에서 operation } a\rightarrow b \text{ flow가 location } p\rightarrow q \text{로 이동한 양}
+\end{aligned}
+
+\min Z =
+\sum_{p\in P}\sum_{(j,l)\in F} C_j x_{pjl}
++
+\sum_{p\in P}\sum_{t\in T\setminus\{1\}}\sum_{(j,l)\in F}\sum_{(k,m)\in F} R_{jk}z_{ptjlkm}
++
+\sum_{t\in T}\sum_{(a,b)\in A}\sum_{p,q\in P} h D_{pq} f_{paqb t}
+
+
+\sum_{(j,l)\in F} x_{pjl} \le 1
+\qquad \forall p\in P
+\\
+x_{pjl} = s_{pjl1}
+\qquad \forall p\in P,\;(j,l)\in F
+\\
+s_{pkmt}
+=
+\sum_{(j,l)\in F} z_{ptjlkm}
+\qquad
+\forall p\in P,\;(k,m)\in F,\;t\in T\setminus\{1\}
+\\
+s_{pjl(t-1)}
+=
+\sum_{(k,m)\in F} z_{ptjlkm}
+\qquad
+\forall p\in P,\;(j,l)\in F,\;t\in T\setminus\{1\}
+\\
+s_{pjlT_{max}}=e_{pjl}
+\qquad
+\forall p\in P,\;(j,l)\in F
+
+v_{plt}\le \sum_{j:(j,l)\in F}\ B_{jl}s_{pjlt}
+\qquad \forall p\in P,\;l\in L,\;t\in T
+\\
+\sum_{p,q\in P} f_{paqb t}=Q_{abt}
+\qquad \forall (a,b)\in A,\;t\in T
+\\
+\sum_{q\in P}\sum_{a:(a,l)\in A} f_{qa p l t}=v_{plt}
+\qquad \forall p\in P,\;l\in L,\;t\in T
+\\
+\sum_{q\in P}\sum_{b:(l,b)\in A} f_{p l q b t}=v_{plt}
+\qquad \forall p\in P,\;l\in L,\;t\in T
+
+

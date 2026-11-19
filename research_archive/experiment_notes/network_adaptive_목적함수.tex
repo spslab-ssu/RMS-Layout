@@ -1,0 +1,16 @@
+\documentclass[landscape,a4paper]{article}
+\usepackage[margin=12mm]{geometry}
+\usepackage{amsmath,amssymb}
+\pagestyle{empty}
+
+\begin{document}
+\begin{equation*}
+\displaystyle
+\min Z =
+\sum_{p\in P}\sum_{j\in J}\sum_{l\in L} c_j x_{pjl}
++\sum_{a\in A^{\mathrm{tr}}} r_{j_a^-j_a^+}z_a
++\sum_{\substack{a\in A^{\mathrm{tr}}\\p_a^-\ne p_a^+}}
+\left(c^{\mathrm{rel}}d_{p_a^-p_a^+}+c^{\mathrm{fix}}\right)z_a
++\sum_{t\in T}\sum_{(p,l,q,r)\in F_t}h\,d_{pq}f_{plqrt}
+\end{equation*}
+\end{document}

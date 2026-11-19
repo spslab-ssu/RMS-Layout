@@ -20,7 +20,7 @@ python3 exp/run_experiments.py \
   --model network_adaptive \
   --seed 1 \
   --time-limit 1800 \
-  --mip-gap 0.0001 \
+  --mip-gap 0.001 \
   --network-warm-start \
 && \
 python3 exp/run_experiments.py \
@@ -30,7 +30,7 @@ python3 exp/run_experiments.py \
   --model network_adaptive \
   --seed 2 \
   --time-limit 1800 \
-  --mip-gap 0.0001 \
+  --mip-gap 0.001 \
   --network-warm-start \
 && \
 python3 exp/run_experiments.py \
@@ -40,7 +40,7 @@ python3 exp/run_experiments.py \
   --model network_adaptive \
   --seed 3 \
   --time-limit 1800 \
-  --mip-gap 0.0001 \
+  --mip-gap 0.001 \
   --network-warm-start
 ```
 

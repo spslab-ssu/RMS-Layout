@@ -1,0 +1,52 @@
+\documentclass[a4paper]{article}
+\usepackage[margin=18mm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{kotex}
+\usepackage{lmodern}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+
+\begin{align*}
+P &: \text{RMT를 설치할 수 있는 위치의 집합}\\
+J &: \text{가능한 RMT configuration의 집합}\\
+L &: \text{생산 operation의 집합}\\
+T &: \text{생산 period의 집합}\\
+F &: \text{가능한 configuration--operation pair의 집합}\\
+A &: \text{operation 간 순서를 나타내는 공정 Arc의 집합}\\
+E &: \text{마지막 상태와 연결되는 Sink Arc의 집합}
+\end{align*}
+
+\begin{align*}
+C_j &: \text{configuration }j\text{를 가진 RMT의 구매비용}\\
+R_{jk} &: \text{configuration }j\text{에서 }k\text{로 변경하는 재구성비용}\\
+B_{jl} &: \text{configuration }j\text{의 operation }l\text{ 생산률}\\
+D_{pq} &: \text{위치 }p\text{와 }q\text{ 사이의 거리}\\
+\gamma_{pq} &: \text{위치 }p\text{에서 }q\text{로 이동하는 relocation 비용}\\
+h &: \text{단위거리·단위물량당 material handling cost}\\
+Q_{abt} &: \text{period }t\text{의 operation Arc }(a,b)\text{ 수요}
+\end{align*}
+
+\begin{align*}
+x_{pjl} &\in\{0,1\}:\quad \text{위치 }p\text{에서 configuration }j\text{를 구매하고 }l\text{로 시작하면 }1\\
+s_{pjlt} &\in\{0,1\}:\quad \text{period }t\text{에 }p\text{에서 }(j,l)\text{ 상태를 선택하면 }1\\
+z_{pqtjlkm} &\in\{0,1\}:\quad \text{period }t-1\text{의 }(p,j,l)\text{에서 }(q,k,m)\text{으로 전이하면 }1\\
+e_{pjl} &\in\{0,1\}:\quad \text{마지막 period의 }(p,j,l)\text{ 상태가 Sink로 종료되면 }1\\
+v_{plt} &\ge0:\quad \text{period }t\text{에 위치 }p\text{에서 operation }l\text{을 처리한 양}\\
+f_{paqbt} &\ge0:\quad \text{period }t\text{에 }a\rightarrow b\text{ 공정물량이 }p\rightarrow q\text{로 이동한 양}
+\end{align*}
+
+\[
+\mathcal{Z}=\left\{
+(p,q,t,j,l,k,m)\middle|
+\begin{array}{l}
+p,q\in P,\quad t\in T\setminus\{1\},\\
+(j,l),(k,m)\in F,\\
+\operatorname{machine}(j)=\operatorname{machine}(k),\\
+R_{jk}\text{ is defined}
+\end{array}
+\right\}
+\]
+
+\end{document}

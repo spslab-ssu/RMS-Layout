@@ -1,0 +1,113 @@
+\documentclass[landscape,a4paper]{article}
+\usepackage[margin=12mm]{geometry}
+\usepackage{kotex}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{xcolor}
+\usepackage{tcolorbox}
+\usepackage{lmodern}
+\pagestyle{empty}
+
+\definecolor{navy}{HTML}{173B69}
+\definecolor{bluebox}{HTML}{DDEBFA}
+\definecolor{pinkbox}{HTML}{FBE5E5}
+\definecolor{orangebox}{HTML}{FCE8C7}
+\definecolor{greenbox}{HTML}{E3F1EC}
+\setlength{\parindent}{0pt}
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+
+\newcommand{\constraint}[1]{\textcolor{navy}{\mathbf{#1}}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\B}{\{0,1\}}
+
+\begin{document}
+
+{\fontsize{25}{29}\selectfont\bfseries\color{navy} Network Adaptive Model}
+\hfill
+{\large 기간별 RMT 상태와 위치 전환을 하나의 Network Flow로 통합}
+
+\vspace{5mm}
+
+\begin{tcolorbox}[colback=bluebox,colframe=bluebox,boxrule=0pt,arc=2mm,left=5mm,right=5mm,top=2mm,bottom=2mm]
+\centering
+{\Large\bfseries 목적함수: 총비용 최소화}
+\vspace{1mm}
+
+\begin{align*}
+\min Z ={}& \underbrace{\sum_{p\in P}\sum_{j\in J}\sum_{l\in L} c_j x_{pjl}}_{\text{RMT 구매비용}}
+ + \underbrace{\sum_{a\in A^{\mathrm{tr}}} r_{j^-_a j^+_a} z_a}_{\text{구성 재구성비용}}\\[-1mm]
+&+ \underbrace{\sum_{a\in A^{\mathrm{tr}}:\,p^-_a\neq p^+_a}
+ \left(c^{\mathrm{rel}} d_{p^-_a p^+_a}+c^{\mathrm{fix}}\right)z_a}_{\text{RMT 위치 이동비용}}
+ + \underbrace{\sum_{t\in T}\sum_{(p,l,q,r)\in F_t} h\,d_{pq} f_{plqrt}}_{\text{자재운반비용(MHC)}}
+\end{align*}
+\end{tcolorbox}
+
+\vspace{2mm}
+\begin{minipage}[t]{0.49\textwidth}
+\begin{tcolorbox}[colback=pinkbox,colframe=pinkbox,boxrule=0pt,arc=2mm,left=4mm,right=4mm,top=2mm,bottom=2mm]
+{\large\bfseries\color{navy} 1. Network Flow 제약식}
+\begin{align*}
+&\sum_{j\in J}\sum_{l\in L}x_{pjl}\le 1 &&\forall p\in P\\[-1mm]
+&\sum_{j,l}s_{pjlt}\le 1 &&\forall p\in P,\ t\in T\\[1mm]
+&\begin{cases}
+ x_{pjl}=s_{pjl t_1}, & t=t_1,\\
+ \displaystyle\sum_{a\in\delta^-(p,j,l,t)}z_a=s_{pjlt}, & t>t_1,\\
+ s_{pjlt}=e_{pjl}, & t=t_{|T|},\\
+ \displaystyle s_{pjlt}=\sum_{a\in\delta^+(p,j,l,t)}z_a, & t<t_{|T|}.
+ \end{cases}
+ &&\forall p,j,l,t
+\end{align*}
+\vspace{-1mm}
+\centering
+\textit{유입 Arc = 선택된 Node = 유출 Arc}
+\end{tcolorbox}
+
+\vspace{2mm}
+\begin{tcolorbox}[colback=orangebox,colframe=orangebox,boxrule=0pt,arc=2mm,left=4mm,right=4mm,top=2mm,bottom=2mm]
+{\large\bfseries\color{navy} 2. 생산 및 자재흐름 제약식}
+\begin{align*}
+&v_{plt}\le \sum_{j\in J_l} \rho_{jl}s_{pjlt}
+ &&\forall p,l,t\\[-1mm]
+&\sum_{q}f_{qlprt}=v_{plt},\qquad
+ \sum_{q}f_{plqrt}=v_{plt}
+ &&\forall p,l,t\\[-1mm]
+&\sum_{p,q}f_{plqrt}=D_{lrt}
+ &&\forall (l,r)\in A,\ t\in T
+\end{align*}
+\end{tcolorbox}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.49\textwidth}
+\begin{tcolorbox}[colback=greenbox,colframe=greenbox,boxrule=0pt,arc=2mm,left=4mm,right=4mm,top=2mm,bottom=2mm]
+{\large\bfseries\color{navy} 3. Shared Resource 제약식}
+\begin{align*}
+\sum_{p\in P}\sum_{j\in J_r}\sum_{l\in L_j}
+ a_{jr}s_{pjlt}\le C_r
+ \qquad \forall r\in R,\ t\in T
+\end{align*}
+\vspace{-1mm}
+\small 구성된 모든 RMT의 resource $r$ 사용량은\newline
+\small period별 가용 capacity $C_r$를 초과하지 않는다.
+\end{tcolorbox}
+
+\vspace{2mm}
+\begin{tcolorbox}[colback=bluebox,colframe=bluebox,boxrule=0pt,arc=2mm,left=4mm,right=4mm,top=2mm,bottom=2mm]
+{\large\bfseries\color{navy} 4. 변수 및 Arc 정의}
+\begin{align*}
+&x_{pjl}\in\B &&\text{위치 $p$에서 RMT $j$의 구매·시작 Arc}\\[-1mm]
+&s_{pjlt}\in\B &&\text{period $t$에서 선택된 상태 Node}\\[-1mm]
+&z_{ptjlkm}\in\B &&\text{이전 상태에서 다음 상태로의 전환 Arc}\\[-1mm]
+&e_{pjl}\in\B,\quad v_{plt},f_{plqrt}\in\R_+ &&\text{종료 Arc, 생산량, 자재흐름}
+\end{align*}
+\vspace{-1mm}
+\small
+Adaptive Arc 집합 $A^{\mathrm{tr}}$는 동일 장비의 구성 전환을 기본으로 하며,\newline
+\small $p^-\neq p^+$인 Arc를 허용하여 relocation과 이동거리 비용을 반영한다.
+\end{tcolorbox}
+\end{minipage}
+
+\vspace{2mm}
+\centering
+{\large\bfseries\color{navy} Adaptive Layout: 생산조건에 따라 RMT의 구성과 위치를 기간별로 동시에 결정}
+
+\end{document}

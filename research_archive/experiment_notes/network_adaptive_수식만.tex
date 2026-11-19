@@ -1,0 +1,55 @@
+\documentclass{article}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{graphicx}
+\usepackage[margin=18mm]{geometry}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+
+\begin{equation}
+\resizebox{\textwidth}{!}{$
+\displaystyle
+\min Z =
+\sum_{p\in P}\sum_{j\in J}\sum_{l\in L} c_j x_{pjl}
++ \sum_{a\in A^{\mathrm{tr}}} r_{j_a^-j_a^+}z_a
+\;+
+\sum_{\substack{a\in A^{\mathrm{tr}}\\p_a^-\ne p_a^+}}
+\left(c^{\mathrm{rel}}d_{p_a^-p_a^+}+c^{\mathrm{fix}}\right)z_a
+\;+
+\sum_{t\in T}\sum_{(p,l,q,r)\in F_t}h\,d_{pq}f_{plqrt}
+$}
+\tag{1}
+\end{equation}
+
+\begin{align}
+\sum_{j\in J}\sum_{l\in L}x_{pjl} &\le 1
+\quad \forall p\in P, \tag{2}\\
+\sum_{j\in J}\sum_{l\in L}s_{pjlt} &\le 1
+\quad \forall p\in P,\ t\in T, \tag{3}\\
+x_{pjl} &= s_{pjlt_1}
+\quad \forall p,j,l, \tag{4}\\
+\sum_{a\in\delta^-(p,j,l,t)}z_a &= s_{pjlt}
+\quad \forall p,j,l,\ t>t_1, \tag{5}\\
+s_{pjlt} &= \sum_{a\in\delta^+(p,j,l,t)}z_a
+\quad \forall p,j,l,\ t<t_{|T|}, \tag{6}\\
+s_{pjlt} &= e_{pjl}
+\quad \forall p,j,l,\ t=t_{|T|}, \tag{7}\\
+\sum_{p\in P}\sum_{j\in J_r}\sum_{l\in L_j}
+a_{jr}s_{pjlt} &\le C_r
+\quad \forall r\in R,\ t\in T, \tag{8}\\
+v_{plt} &\le \sum_{j\in J_l}\rho_{jl}s_{pjlt}
+\quad \forall p\in P,\ l\in L,\ t\in T, \tag{9}\\
+\sum_q f_{qrlpt} &= v_{plt}
+\quad \forall p,l,t, \tag{10}\\
+\sum_q f_{plqrt} &= v_{plt}
+\quad \forall p,l,t, \tag{11}\\
+\sum_{p\in P}\sum_q f_{plqrt} &= D_{lrt}
+\quad \forall (l,r)\in A,\ t\in T, \tag{12}\\
+x_{pjl},\ s_{pjlt},\ z_a,\ e_{pjl} &\in \{0,1\}
+\quad \forall p,j,l,t,a, \tag{13}\\
+v_{plt},\ f_{plqrt} &\ge 0
+\quad \forall p,l,q,r,t. \tag{14}
+\end{align}
+
+\end{document}

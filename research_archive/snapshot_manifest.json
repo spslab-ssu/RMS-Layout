@@ -1,0 +1,677 @@
+[
+  {
+    "source": "실험내용정리/1_2_3차_실험_경진대회_제출자료_구성안.md",
+    "archive": "research_archive/experiment_notes/1_2_3차_실험_경진대회_제출자료_구성안.md",
+    "sha256": "c1dcc452c7a22e19067b89d04d62d1dd9407d528e91d5d3cfc550d0bd1b0e50a"
+  },
+  {
+    "source": "실험내용정리/1차 실험/11페이지_실험설계_그래프/1차실험_레이아웃별_Best_Bound_Gap.png",
+    "archive": "research_archive/experiment_notes/1차 실험/11페이지_실험설계_그래프/1차실험_레이아웃별_Best_Bound_Gap.png",
+    "sha256": "b76e3764c1aba4b27e3136bcc6fccec44e04ab769b8de893dd8562e22c47d892"
+  },
+  {
+    "source": "실험내용정리/1차 실험/11페이지_실험설계_그래프/1차실험_레이아웃별_Best_Bound_Gap.svg",
+    "archive": "research_archive/experiment_notes/1차 실험/11페이지_실험설계_그래프/1차실험_레이아웃별_Best_Bound_Gap.svg",
+    "sha256": "8e0dac45a3451412db0dcaa61295b1e38436019e2268c6f0d07406a5560293a2"
+  },
+  {
+    "source": "실험내용정리/1차 실험/11페이지_실험설계_그래프/1차실험_레이아웃별_Final_MIP_Gap.png",
+    "archive": "research_archive/experiment_notes/1차 실험/11페이지_실험설계_그래프/1차실험_레이아웃별_Final_MIP_Gap.png",
+    "sha256": "f55ba5dfc3767f0bf4b4164d5af9c177d968953e79e6ba8c6ff7a4c4f38b1b98"
+  },
+  {
+    "source": "실험내용정리/1차 실험/11페이지_실험설계_그래프/1차실험_레이아웃별_Final_MIP_Gap.svg",
+    "archive": "research_archive/experiment_notes/1차 실험/11페이지_실험설계_그래프/1차실험_레이아웃별_Final_MIP_Gap.svg",
+    "sha256": "6d663f23b0ecd043ed83bca706ef8c7d34127849af88d448386d1c22a0e9bc59"
+  },
+  {
+    "source": "실험내용정리/1차 실험/11페이지_실험설계_그래프/1차실험_레이아웃별_실행시간.png",
+    "archive": "research_archive/experiment_notes/1차 실험/11페이지_실험설계_그래프/1차실험_레이아웃별_실행시간.png",
+    "sha256": "b45999cc6be39fd4bd4733cf2290b495a7434ff2bda1430c15a9e8fe40621d64"
+  },
+  {
+    "source": "실험내용정리/1차 실험/11페이지_실험설계_그래프/1차실험_레이아웃별_실행시간.svg",
+    "archive": "research_archive/experiment_notes/1차 실험/11페이지_실험설계_그래프/1차실험_레이아웃별_실행시간.svg",
+    "sha256": "95301076f7e30bcfc9396fe5298e13aa0228e284ffe87d45d0a6c2aab89bebda"
+  },
+  {
+    "source": "실험내용정리/1차 실험/11페이지_실험설계_그래프/1차실험_실험설계_및_평가지표_슬라이드_시안.png",
+    "archive": "research_archive/experiment_notes/1차 실험/11페이지_실험설계_그래프/1차실험_실험설계_및_평가지표_슬라이드_시안.png",
+    "sha256": "9e0e05576dce0f0b2532154982b5c5022148a2b30282b4d0d7280777ec9c9979"
+  },
+  {
+    "source": "실험내용정리/1차 실험/11페이지_실험설계_그래프/generate_bound_quality_slide.py",
+    "archive": "research_archive/experiment_notes/1차 실험/11페이지_실험설계_그래프/generate_bound_quality_slide.py",
+    "sha256": "a388a2b458b2068d78e508f8c08addb0d656c45d0ec980edf7ecadcd96fb6423"
+  },
+  {
+    "source": "실험내용정리/1차 실험/1_summary.csv",
+    "archive": "research_archive/experiment_notes/1차 실험/1_summary.csv",
+    "sha256": "e02602da089e913a6330818c256ecd6d5e533a8b77ae85be68908a4066adbd77"
+  },
+  {
+    "source": "실험내용정리/1차 실험/1차실험_결과정리.md",
+    "archive": "research_archive/experiment_notes/1차 실험/1차실험_결과정리.md",
+    "sha256": "a5c4f152b72821f10a750d9abe5efce5d7f30a77353feb0366013aa6d8720784"
+  },
+  {
+    "source": "실험내용정리/1차 실험/1차실험_발표구성_및_결과해석.md",
+    "archive": "research_archive/experiment_notes/1차 실험/1차실험_발표구성_및_결과해석.md",
+    "sha256": "c764c3aec7721b15d4c760b3498dc1a0368e08ef10dd58f6fa6cdea741fa09eb"
+  },
+  {
+    "source": "실험내용정리/1차 실험/1차실험_부품별_모델_MIP_Gap.png",
+    "archive": "research_archive/experiment_notes/1차 실험/1차실험_부품별_모델_MIP_Gap.png",
+    "sha256": "a08945fe94f80e07353ab6dd174b4aaf0c397641cad0cf6d535c3b9ad75915f5"
+  },
+  {
+    "source": "실험내용정리/1차 실험/1차실험_부품별_모델_MIP_Gap.svg",
+    "archive": "research_archive/experiment_notes/1차 실험/1차실험_부품별_모델_MIP_Gap.svg",
+    "sha256": "8814e73374d7c8b955f878f2d3527d288afa0ebcbfec9480233da0dce86db121"
+  },
+  {
+    "source": "실험내용정리/1차 실험/1차실험_부품별_모델_실행시간.png",
+    "archive": "research_archive/experiment_notes/1차 실험/1차실험_부품별_모델_실행시간.png",
+    "sha256": "27047c6feaf044fad0889cfcc4f868a427cf60ec6ccce9463a4f3071db736747"
+  },
+  {
+    "source": "실험내용정리/1차 실험/1차실험_부품별_모델_실행시간.svg",
+    "archive": "research_archive/experiment_notes/1차 실험/1차실험_부품별_모델_실행시간.svg",
+    "sha256": "06a311ccfb0f82172095731f584b26c6ac254d2631139828ad7a5bc3f410fc42"
+  },
+  {
+    "source": "실험내용정리/1차 실험/3_summary.csv",
+    "archive": "research_archive/experiment_notes/1차 실험/3_summary.csv",
+    "sha256": "3a4f95e81ca70c95dd62aa893139b3f45dcbe488cac7956c4f86332fcbd7bc3e"
+  },
+  {
+    "source": "실험내용정리/1차 실험/5_summary.csv",
+    "archive": "research_archive/experiment_notes/1차 실험/5_summary.csv",
+    "sha256": "695a0024dddc390ef07b6a51de53a57c1cc761e85bd3096f728fe7eddd46b7e1"
+  },
+  {
+    "source": "실험내용정리/1차 실험/7_summary.csv",
+    "archive": "research_archive/experiment_notes/1차 실험/7_summary.csv",
+    "sha256": "fe0b7f78c1fa14f24558dd5d20f8590e5f6348882d718b0efa6af26b0807cc7c"
+  },
+  {
+    "source": "실험내용정리/1차 실험/generate_bound_quality_slide.py",
+    "archive": "research_archive/experiment_notes/1차 실험/generate_bound_quality_slide.py",
+    "sha256": "f7ea576e3ae314850e2fbfab7ad016477f4a5fb0bf885461e6441022b54b5c48"
+  },
+  {
+    "source": "실험내용정리/1차 실험/generate_first_experiment_graphs.py",
+    "archive": "research_archive/experiment_notes/1차 실험/generate_first_experiment_graphs.py",
+    "sha256": "472faaf29fad5c050c12943b0b21b1d414f53cd30ceb92e503ef076df4924562"
+  },
+  {
+    "source": "실험내용정리/1차 실험/p1_Adaptive_재실행_명령어.md",
+    "archive": "research_archive/experiment_notes/1차 실험/p1_Adaptive_재실행_명령어.md",
+    "sha256": "c9255824a2357c60f7622414ee21cf69ef4bd25de4580c848b2c3fd082beefd2"
+  },
+  {
+    "source": "실험내용정리/1차_relaxation/1차실험_레이아웃별_LP_bound_gap_to_incumbent.png",
+    "archive": "research_archive/experiment_notes/1차_relaxation/1차실험_레이아웃별_LP_bound_gap_to_incumbent.png",
+    "sha256": "ea32bb52a6b3bfc6bf4ba770ae201fc29ce43e13d7dc070dc56e66e7727dbbbf"
+  },
+  {
+    "source": "실험내용정리/1차_relaxation/1차실험_레이아웃별_LP_bound_gap_to_incumbent.svg",
+    "archive": "research_archive/experiment_notes/1차_relaxation/1차실험_레이아웃별_LP_bound_gap_to_incumbent.svg",
+    "sha256": "a31865bafe428e8e92bf7819e1e6a943fa20df4916a458aabccd2f3643bd4765"
+  },
+  {
+    "source": "실험내용정리/1차_relaxation/1차실험_레이아웃별_LP_relaxation_시간.png",
+    "archive": "research_archive/experiment_notes/1차_relaxation/1차실험_레이아웃별_LP_relaxation_시간.png",
+    "sha256": "0f1b61777b4930e9b831d3f118f69093bdf27685192b44c42a5caa27c8991ebe"
+  },
+  {
+    "source": "실험내용정리/1차_relaxation/1차실험_레이아웃별_LP_relaxation_시간.svg",
+    "archive": "research_archive/experiment_notes/1차_relaxation/1차실험_레이아웃별_LP_relaxation_시간.svg",
+    "sha256": "41b98e3a7b47c4071fda1669ca6e8434d71d6e8c0f0ec770ae2780e6cb9c643b"
+  },
+  {
+    "source": "실험내용정리/1차_relaxation/1차실험_레이아웃별_초기_LP_relaxation_bound.png",
+    "archive": "research_archive/experiment_notes/1차_relaxation/1차실험_레이아웃별_초기_LP_relaxation_bound.png",
+    "sha256": "7d167ae9a6b20f7a80c17cda4b40c1d0831599e73df9342cd8d668cca9a64ed7"
+  },
+  {
+    "source": "실험내용정리/1차_relaxation/1차실험_레이아웃별_초기_LP_relaxation_bound.svg",
+    "archive": "research_archive/experiment_notes/1차_relaxation/1차실험_레이아웃별_초기_LP_relaxation_bound.svg",
+    "sha256": "2cbc67ddee2a46f4d0eafb0265536df4d14d5ae509340ad2e9b9110566d7b6ba"
+  },
+  {
+    "source": "실험내용정리/1차_relaxation/generate_lp_graphs.py",
+    "archive": "research_archive/experiment_notes/1차_relaxation/generate_lp_graphs.py",
+    "sha256": "43b048b3dc259fc53c8fbd9be5e9c04c9c551b58e201cea6c3fe358f1192bf65"
+  },
+  {
+    "source": "실험내용정리/1차_relaxation/lp_summary.csv",
+    "archive": "research_archive/experiment_notes/1차_relaxation/lp_summary.csv",
+    "sha256": "3cc701948dcab7eb012a8bb5e6821372f02cdb9d26c403c14709e1d068866262"
+  },
+  {
+    "source": "실험내용정리/2차 실험/2차실험_결과분석_및_다음실험.md",
+    "archive": "research_archive/experiment_notes/2차 실험/2차실험_결과분석_및_다음실험.md",
+    "sha256": "87561ddfe1324d19ca85426d367c6d997d30852ff2d0aebdab53ba52c36d22b1"
+  },
+  {
+    "source": "실험내용정리/2차 실험/2차실험_전체데이터.csv",
+    "archive": "research_archive/experiment_notes/2차 실험/2차실험_전체데이터.csv",
+    "sha256": "6c94f2c46f40f722ff394765408a8fa1509bdbc319d9fbeee491d501008f0fb7"
+  },
+  {
+    "source": "실험내용정리/2차 실험/2차실험_전체데이터정리.md",
+    "archive": "research_archive/experiment_notes/2차 실험/2차실험_전체데이터정리.md",
+    "sha256": "05f91539718269f9f97b7b4817fdb22f30dc3d5255a39a11f69b9faf3e54952d"
+  },
+  {
+    "source": "실험내용정리/2차 실험/2차와_3차_실험_비교분석.md",
+    "archive": "research_archive/experiment_notes/2차 실험/2차와_3차_실험_비교분석.md",
+    "sha256": "3991b837592a1609980cedccb703c0bb6550a3fb6849d8d561dc4428a1ab3567"
+  },
+  {
+    "source": "실험내용정리/2차 실험/3_summary.csv",
+    "archive": "research_archive/experiment_notes/2차 실험/3_summary.csv",
+    "sha256": "607063d75fbdb7729501897011c8bd2c5b2e2f5f5a40fb1184fcce891567ffa6"
+  },
+  {
+    "source": "실험내용정리/2차 실험/5_summary.csv",
+    "archive": "research_archive/experiment_notes/2차 실험/5_summary.csv",
+    "sha256": "5a4a0d64c33bf8c87972d59ccbbc67a4aadd618df6c9d9e94872285cf4bf9a98"
+  },
+  {
+    "source": "실험내용정리/3차 실험/1_summary.csv",
+    "archive": "research_archive/experiment_notes/3차 실험/1_summary.csv",
+    "sha256": "9eac5b8a05329f5033ed950409fa19d3b300b91199df446b1e3ac858c6500936"
+  },
+  {
+    "source": "실험내용정리/3차 실험/3_summary.csv",
+    "archive": "research_archive/experiment_notes/3차 실험/3_summary.csv",
+    "sha256": "5e12bd449ba1bf74e1cd68fda20289bb1134534b3f529f06f0bbf19116e6a9b5"
+  },
+  {
+    "source": "실험내용정리/3차 실험/3차실험_결과분석.md",
+    "archive": "research_archive/experiment_notes/3차 실험/3차실험_결과분석.md",
+    "sha256": "40cae7019f9356751014524a4d23610dc784ecb0e262f715318e8f3d489f3b7f"
+  },
+  {
+    "source": "실험내용정리/3차 실험/5_summary.csv",
+    "archive": "research_archive/experiment_notes/3차 실험/5_summary.csv",
+    "sha256": "74969a9a4a98e0b90a979290674ce60d238d96e27597d9401a933fec10e99b0a"
+  },
+  {
+    "source": "실험내용정리/6페이지_선행연구_및_Saffar_한계점_구성안.md",
+    "archive": "research_archive/experiment_notes/6페이지_선행연구_및_Saffar_한계점_구성안.md",
+    "sha256": "b6f2323bfb91e8b67e26cce42f10487c5d1c0e79e5b7cb86f44b56953282136b"
+  },
+  {
+    "source": "실험내용정리/8페이지_Network_Adaptive_수식.pdf",
+    "archive": "research_archive/experiment_notes/8페이지_Network_Adaptive_수식.pdf",
+    "sha256": "be400754ada9d31b02313c1bf934de7afc963ebded6711bad32441e1c9b725e4"
+  },
+  {
+    "source": "실험내용정리/8페이지_Network_Adaptive_수식.tex",
+    "archive": "research_archive/experiment_notes/8페이지_Network_Adaptive_수식.tex",
+    "sha256": "59c8f4214f7cd075db8f90f1365896ce70c2e0e5e9c45ff47d669c9deaf1603d"
+  },
+  {
+    "source": "실험내용정리/Adaptive_Layout_슬라이드_시안.png",
+    "archive": "research_archive/experiment_notes/Adaptive_Layout_슬라이드_시안.png",
+    "sha256": "d92bb53f7f948438e060ef947170e5b3014fe7972d55db7f306961a0b7f42591"
+  },
+  {
+    "source": "실험내용정리/Adaptive_Layout_슬라이드_시안.py",
+    "archive": "research_archive/experiment_notes/Adaptive_Layout_슬라이드_시안.py",
+    "sha256": "1389dd73c008bb06f9ecaa18f18d453499a856610bfb3a25b57797fcf2c38de1"
+  },
+  {
+    "source": "실험내용정리/network model수식 정리본.tex",
+    "archive": "research_archive/experiment_notes/network model수식 정리본.tex",
+    "sha256": "0f88e661f3e6efb790ac09efbb8d68121ceca29356863cb3421ec4533a9f812c"
+  },
+  {
+    "source": "실험내용정리/network_adaptive_거리제한_색상매칭.png",
+    "archive": "research_archive/experiment_notes/network_adaptive_거리제한_색상매칭.png",
+    "sha256": "d6f63b0ddbba8fdb8fb203d2d10d6d5e54c0e8373f5b3878a9a785473cca1102"
+  },
+  {
+    "source": "실험내용정리/network_adaptive_거리제한_색상매칭.svg",
+    "archive": "research_archive/experiment_notes/network_adaptive_거리제한_색상매칭.svg",
+    "sha256": "fbb5ec1295546ebb21153f1bd3676db1dc084756e5f7db7a208443101297928e"
+  },
+  {
+    "source": "실험내용정리/network_adaptive_거리제한_수식.tex",
+    "archive": "research_archive/experiment_notes/network_adaptive_거리제한_수식.tex",
+    "sha256": "6888cdc0722dc4c8b5605fed30f3eed23dcb61c24a1815d43233a41f27665d8f"
+  },
+  {
+    "source": "실험내용정리/network_adaptive_목적함수.tex",
+    "archive": "research_archive/experiment_notes/network_adaptive_목적함수.tex",
+    "sha256": "a01b0bdccc7b7145c0741552def75eff1cdf99c25d91e38ed00f7b9bc6a87e61"
+  },
+  {
+    "source": "실험내용정리/network_adaptive_수식만.tex",
+    "archive": "research_archive/experiment_notes/network_adaptive_수식만.tex",
+    "sha256": "bc6068aa40bba8c8fd0abbe247c11511c3e71b4b2b715d2eb6e65cc0a4b38a7a"
+  },
+  {
+    "source": "실험내용정리/network_adaptive_제약식.tex",
+    "archive": "research_archive/experiment_notes/network_adaptive_제약식.tex",
+    "sha256": "40764c55837edc73d1ab29c2812a9b4d0f81e3ca7164341fced2248b327dff02"
+  },
+  {
+    "source": "실험내용정리/network_adaptive_제약식_왼쪽정렬.tex",
+    "archive": "research_archive/experiment_notes/network_adaptive_제약식_왼쪽정렬.tex",
+    "sha256": "55492ce75a16e463f4ba62efd2fc6501e930cd3baf504c618aeea649d199cc05"
+  },
+  {
+    "source": "실험내용정리/network_adaptive_집합_파라미터_변수.tex",
+    "archive": "research_archive/experiment_notes/network_adaptive_집합_파라미터_변수.tex",
+    "sha256": "b17f64ec0f1b17539aebbe7a0bc0b02f6bcadbfb2e3a6b97a92d82cc48767f45"
+  },
+  {
+    "source": "실험내용정리/network_adaptive_집합_파라미터_변수_색상매칭.png",
+    "archive": "research_archive/experiment_notes/network_adaptive_집합_파라미터_변수_색상매칭.png",
+    "sha256": "c15b362d08eebb1323f94585fcf826804eee7f4221573b4ebd29d40aa0032e2c"
+  },
+  {
+    "source": "실험내용정리/network_adaptive_집합_파라미터_변수_색상매칭.py",
+    "archive": "research_archive/experiment_notes/network_adaptive_집합_파라미터_변수_색상매칭.py",
+    "sha256": "859a3734870393542a8d46cfaa2c24efe85a11a6156fe0f91625cc82fe1f0504"
+  },
+  {
+    "source": "실험내용정리/network_adaptive_최종_수식.pdf",
+    "archive": "research_archive/experiment_notes/network_adaptive_최종_수식.pdf",
+    "sha256": "f140bf576d27e2674dd8ef770c41ff1852248ffac7dba76f764b3e4ca85d3dec"
+  },
+  {
+    "source": "실험내용정리/network_adaptive_최종_수식.tex",
+    "archive": "research_archive/experiment_notes/network_adaptive_최종_수식.tex",
+    "sha256": "782ef2cbe441f0d7e8e39632d09cea60c0e9237f3b264d69e3273f71e363ec22"
+  },
+  {
+    "source": "실험내용정리/정리.md",
+    "archive": "research_archive/experiment_notes/정리.md",
+    "sha256": "88dc59aba51d5a9f32eff74e95b06a00a16fad2be110b604a68252f06e6f4a07"
+  },
+  {
+    "source": "실험내용정리/경진대회_2차_3차_실험_결과구성안.md",
+    "archive": "research_archive/experiment_notes/경진대회_2차_3차_실험_결과구성안.md",
+    "sha256": "4359a7e5431c6a282bd18ff8aa1e29b609353cf08ff747b8f7e336ad320665df"
+  },
+  {
+    "source": "실험내용정리/발표자료_피드백_수정안.md",
+    "archive": "research_archive/experiment_notes/발표자료_피드백_수정안.md",
+    "sha256": "ac4c8411bbb2b0db04ea197d53050a456548a4b5081f0e2233204506c371a74a"
+  },
+  {
+    "source": "실험내용정리/추계학술대회_제출자료_실험결과_및_Saffar_한계.md",
+    "archive": "research_archive/experiment_notes/추계학술대회_제출자료_실험결과_및_Saffar_한계.md",
+    "sha256": "ead7c7c5cb2f7b9e8182d6b855f9c80a3bccc7879c266e493f08c8c6ac548783"
+  },
+  {
+    "source": "presentation_revision_exp1/adaptive_gap_overview.png",
+    "archive": "research_archive/presentation_revision_exp1/adaptive_gap_overview.png",
+    "sha256": "7614b8b8b2c44aa3017d11ce4dad8d9b2c44afbf40cb28e9f6e324afb22afb07"
+  },
+  {
+    "source": "presentation_revision_exp1/adaptive_lp_overview.png",
+    "archive": "research_archive/presentation_revision_exp1/adaptive_lp_overview.png",
+    "sha256": "07e9b1e120cb348fb3de43eb3f1c85bd8d7ee527ba0e8e37c8ab44c1ef58ec50"
+  },
+  {
+    "source": "presentation_revision_exp1/experiment_1_conditions.png",
+    "archive": "research_archive/presentation_revision_exp1/experiment_1_conditions.png",
+    "sha256": "fce52bf13661779887d43cbbebd8f4329d8b7ad25f6d118699bfa32f689f31a8"
+  },
+  {
+    "source": "presentation_revision_exp1/experiment_1_redesign.png",
+    "archive": "research_archive/presentation_revision_exp1/experiment_1_redesign.png",
+    "sha256": "00389d2e1e93f4d2ce8cffd3ca0b31ffc4a5427a821e7e0253b57dbc24637ee2"
+  },
+  {
+    "source": "presentation_revision_exp1/fixed_gap_overview.png",
+    "archive": "research_archive/presentation_revision_exp1/fixed_gap_overview.png",
+    "sha256": "d4f1023251303954024d84cf9307f1bb42567cbc05a40e4b1a427de81554bcf5"
+  },
+  {
+    "source": "presentation_revision_exp1/fixed_lp_overview.png",
+    "archive": "research_archive/presentation_revision_exp1/fixed_lp_overview.png",
+    "sha256": "766ef76aab10b224b8d13e83dd9a609a239b684cbadfcec596fb88dcd6f0fead"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p1/p1_high_t2_s01.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p1/p1_high_t2_s01.csv",
+    "sha256": "b62031ffea801b8178d62411700c66dcbca14b12a94f81d4a8eb7ff32e939667"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p1/p1_high_t2_s02.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p1/p1_high_t2_s02.csv",
+    "sha256": "36ac4032c5f6b1e192e625daf368ccd05d780407f26b3c1ff72ac31309cedb5e"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p1/p1_high_t2_s03.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p1/p1_high_t2_s03.csv",
+    "sha256": "f217c44d9104ae290004e1152d46a395748ea14b983ff1b29dce7ac35e46763b"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p1/p1_high_t4_s01.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p1/p1_high_t4_s01.csv",
+    "sha256": "a9309d6e1c0233c95d092099064c7d2d9ff6caf6cc38e7c297814c61c5591bc9"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p1/p1_high_t4_s02.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p1/p1_high_t4_s02.csv",
+    "sha256": "f85d4bb4f5600b53f73beaaffd159d27d8bff2f9e21dba39f9f3c3bf98e79bd9"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p1/p1_high_t4_s03.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p1/p1_high_t4_s03.csv",
+    "sha256": "bab61f1cc2e7527f5ac30110c3a8263715a628990426cd581fcac05a8b7dfefc"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p1/p1_high_t6_s01.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p1/p1_high_t6_s01.csv",
+    "sha256": "abfe567cbb356a2b2b96b3ec18f0369ac4dd18416afc8e83ae05515ac4cd78ea"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p1/p1_high_t6_s02.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p1/p1_high_t6_s02.csv",
+    "sha256": "3ee9ed38c61432695fb77cc753c3c2017c75b519d139f954430c85ef27587f8d"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p1/p1_high_t6_s03.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p1/p1_high_t6_s03.csv",
+    "sha256": "29a07d225c92972eb32ad7c5571ff079c7bc285a256ef58b0a20a1eb25e743e1"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p1/p1_low_t2_s01.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p1/p1_low_t2_s01.csv",
+    "sha256": "66025985a81598008d6d56f55cd5d58fe7ac4a58deee859817458087eb6daccd"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p1/p1_low_t2_s02.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p1/p1_low_t2_s02.csv",
+    "sha256": "0b87b930c572bc45ebc08bd42e7072fa7ee365505ccf56ff96aae5646b9a81c2"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p1/p1_low_t2_s03.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p1/p1_low_t2_s03.csv",
+    "sha256": "7b35295bcbe0c628f157f153934e8c7397b9c5a32aecc6000fb1b041f645d3e6"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p1/p1_low_t4_s01.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p1/p1_low_t4_s01.csv",
+    "sha256": "1982b3f7b56f6187256736a1de78cbc523bbf78c448179d3a68136c8d9e5ea2a"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p1/p1_low_t4_s02.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p1/p1_low_t4_s02.csv",
+    "sha256": "b0764bd0e893f51a27473f774b686b5eca6da294ceebf5c7da53f154141a05db"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p1/p1_low_t4_s03.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p1/p1_low_t4_s03.csv",
+    "sha256": "517df8b45004663749f7a191081b3c5e6906226a5a985984a6c2f2721bd1be51"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p1/p1_low_t6_s01.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p1/p1_low_t6_s01.csv",
+    "sha256": "37e2edb00042c99ab474bd9e2119fdef147e167ed07586414001b023ba1287c3"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p1/p1_low_t6_s02.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p1/p1_low_t6_s02.csv",
+    "sha256": "fbf352acd0b299e0b83befe8275d803f26257026d092dffa0dc4bf0f445c8ca9"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p1/p1_low_t6_s03.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p1/p1_low_t6_s03.csv",
+    "sha256": "8ed1c882d8b394ff1102b8908ac2a909427ee010a3c5b04db28682ed20073bf6"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p3/p3_high_t2_s01.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p3/p3_high_t2_s01.csv",
+    "sha256": "28d38cf10289a178b8e8e3c445c7f05bde4ec2d7265a2247a1c5ee00573d509c"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p3/p3_high_t2_s02.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p3/p3_high_t2_s02.csv",
+    "sha256": "c14a1ead09b9d7171c32a1b8e0e153c5bbb6a834e9de4b118d53ea78d3d9fa1d"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p3/p3_high_t2_s03.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p3/p3_high_t2_s03.csv",
+    "sha256": "b5ee34261e4f0686ab2392b326135cebb948f08a9ae965ec81a859b04ae25218"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p3/p3_high_t4_s01.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p3/p3_high_t4_s01.csv",
+    "sha256": "21528ad8a8829e0a6fef26aba2f648ec371885ef75f65696d2debe9bfacddafe"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p3/p3_high_t4_s02.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p3/p3_high_t4_s02.csv",
+    "sha256": "ff0cdf93884fc100af48e29c8c00dac0069ac21c5955c3e95a80dd57bc8385f8"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p3/p3_high_t4_s03.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p3/p3_high_t4_s03.csv",
+    "sha256": "3f2543e9825064c800a8097f00c695de2fc642aa9d7e8fd77e36ee87a757731b"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p3/p3_high_t6_s01.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p3/p3_high_t6_s01.csv",
+    "sha256": "54a0859e6e2c455e746e0bddd4a13a06586fec187d0c941ba74ada07a200d4ce"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p3/p3_high_t6_s02.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p3/p3_high_t6_s02.csv",
+    "sha256": "2f626d8aa82ca917190f5c4852cec6e5010bbf0cdb260be5d3185211b63b5552"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p3/p3_high_t6_s03.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p3/p3_high_t6_s03.csv",
+    "sha256": "9e453994513ab29b805524d5799a70dd166f5b68e3f35ed164e434908abc2fd2"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p3/p3_low_t2_s01.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p3/p3_low_t2_s01.csv",
+    "sha256": "7223d95cbc57b6ef8e0c55c3e20c60203ec885df9cada4370cae3d2db1db74ce"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p3/p3_low_t2_s02.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p3/p3_low_t2_s02.csv",
+    "sha256": "eef83c1fb41206f3e6b51907bee679dbd97bb8370d0c6357152ddb6e874763a5"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p3/p3_low_t2_s03.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p3/p3_low_t2_s03.csv",
+    "sha256": "499b60d8092bebc4ca765d36edde5d006c38ab7e9fce1dba47ad069e1a69c923"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p3/p3_low_t4_s01.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p3/p3_low_t4_s01.csv",
+    "sha256": "c4670867d8bd7284fabb81d9e66b535d8a424e99fe97adf987bc33e960f1c324"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p3/p3_low_t4_s02.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p3/p3_low_t4_s02.csv",
+    "sha256": "a5c1e2648f24ebe4b21729beaae9c34cd79d2f01d31f743113c76a1b307e73bc"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p3/p3_low_t4_s03.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p3/p3_low_t4_s03.csv",
+    "sha256": "dec9460083b29eef7bf1d1efc4a267c8546085962ea1d254113af7a2d242b8a6"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p3/p3_low_t6_s01.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p3/p3_low_t6_s01.csv",
+    "sha256": "56a220fa940422f5b59541e816fff4f12d736933a0f72010c19b06aa930d43ba"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p3/p3_low_t6_s02.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p3/p3_low_t6_s02.csv",
+    "sha256": "7526fce33ce985b3b533eb7e870c294a41e625887d19f434d50a2a2aaea27dde"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p3/p3_low_t6_s03.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p3/p3_low_t6_s03.csv",
+    "sha256": "533c7144454db58418845ebd38bfdf88fb44660370cf6afa38ef8422c9089eab"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p5/p5_high_t2_s01.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p5/p5_high_t2_s01.csv",
+    "sha256": "61a57b1ef1f19ec09e788ec5e4c49dd06dcbc93d82791ee99d06ffe7ff5e3e8a"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p5/p5_high_t2_s02.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p5/p5_high_t2_s02.csv",
+    "sha256": "8611ad8a949425f8d0474a1b8fab436c4e14143d32f6680dc1baa73954c99de1"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p5/p5_high_t2_s03.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p5/p5_high_t2_s03.csv",
+    "sha256": "60df29fae500ccfc7a4f9f7b640a6d9248adba3da8a57b0b3772ebbed8f0cdf6"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p5/p5_high_t4_s01.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p5/p5_high_t4_s01.csv",
+    "sha256": "9816ead4ccaf06d551d7029ca5150c9ebfed1fd2f6223fef70330c1a9833b51e"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p5/p5_high_t4_s02.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p5/p5_high_t4_s02.csv",
+    "sha256": "6d76674db76a00130c1a0a7b19d345c48fc28b8497f3af562d9e5a435b8f67bf"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p5/p5_high_t4_s03.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p5/p5_high_t4_s03.csv",
+    "sha256": "a59deabc7f651c7a1a21fb69ae4ee5a0c78273e8431db7ad6570814d0ae5bbc9"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p5/p5_high_t6_s01.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p5/p5_high_t6_s01.csv",
+    "sha256": "7be70e6f9928e0e1ba40555c41801647b51dcd2a1e6e08b6fd093e6da9c27e45"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p5/p5_high_t6_s02.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p5/p5_high_t6_s02.csv",
+    "sha256": "e73701548ea01e9091d4ed29dade99f19a2f975302f5daa00c1530e6108bc627"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p5/p5_high_t6_s03.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p5/p5_high_t6_s03.csv",
+    "sha256": "35b8c7924e9106e34b17a46278ce5e93a721b529363d149a9e2df81997cbd599"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p5/p5_low_t2_s01.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p5/p5_low_t2_s01.csv",
+    "sha256": "42c8e7f524739d550bb837f4a0afc1db14f90444d03c28d1bac80f6353956b12"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p5/p5_low_t2_s02.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p5/p5_low_t2_s02.csv",
+    "sha256": "c72dded5ef7b639fab80eecaa284ab000a6d4704ebcace470272cdafc66b9ef4"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p5/p5_low_t2_s03.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p5/p5_low_t2_s03.csv",
+    "sha256": "235fc5fdeba952628ffe410ce7b6d64d254ca9e475bf2a503ca68d5c1dfb23f6"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p5/p5_low_t4_s01.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p5/p5_low_t4_s01.csv",
+    "sha256": "54acfe8aa6d5391d7daf08d7a8c87f4fb7303771020b1f1749ac0592834c9b0e"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p5/p5_low_t4_s02.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p5/p5_low_t4_s02.csv",
+    "sha256": "d9831cf7112a0c5f31a57b80b7cea46fc56a11752db2ad71c08e289e8e61e30a"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p5/p5_low_t4_s03.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p5/p5_low_t4_s03.csv",
+    "sha256": "1846dd0ff45762273a52a798389229796ab063878e0798f2eeb20bb6bbcdbbfc"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p5/p5_low_t6_s01.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p5/p5_low_t6_s01.csv",
+    "sha256": "143eaa784f8c78ce936477eca7f79e5c09e13c6b17735d8c469eafb35574b0c5"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p5/p5_low_t6_s02.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p5/p5_low_t6_s02.csv",
+    "sha256": "3d0e9f32154e8dc36a8511a3583007d4827edb244d002e5cc9fb27ed33a2013c"
+  },
+  {
+    "source": "3차실험/Data/demands/exp_3/p5/p5_low_t6_s03.csv",
+    "archive": "research_archive/exp3_snapshot/Data/demands/exp_3/p5/p5_low_t6_s03.csv",
+    "sha256": "69371523c4af9c087f04097cdc51de28f95e4f2bc1924ccb898654abc518721c"
+  },
+  {
+    "source": "3차실험/Data/locations/layout_22.csv",
+    "archive": "research_archive/exp3_snapshot/Data/locations/layout_22.csv",
+    "sha256": "6797f5d37c3ffdac1575211f7d1b8df422fd07c806a9a19b17c23a5273bd2ddb"
+  },
+  {
+    "source": "3차실험/Data/locations/layout_27.csv",
+    "archive": "research_archive/exp3_snapshot/Data/locations/layout_27.csv",
+    "sha256": "63c8a5ec13b5f94eecfa64f5c90c48660ab352d83fd0b0fdff2e5c5829cdedf4"
+  },
+  {
+    "source": "3차실험/Data/parameters/exp_3/period_2.csv",
+    "archive": "research_archive/exp3_snapshot/Data/parameters/exp_3/period_2.csv",
+    "sha256": "6ddd894e8e6a8ef25f966f0167305bc5e3af082a0cf3cc22360db00aa477f900"
+  },
+  {
+    "source": "3차실험/Data/parameters/exp_3/period_4.csv",
+    "archive": "research_archive/exp3_snapshot/Data/parameters/exp_3/period_4.csv",
+    "sha256": "4c7669f812684b2126b8b15a031cbef90093002236017f858eaf711fe1b8c51a"
+  },
+  {
+    "source": "3차실험/Data/parameters/exp_3/period_6.csv",
+    "archive": "research_archive/exp3_snapshot/Data/parameters/exp_3/period_6.csv",
+    "sha256": "4dcccb874100ba659c221f4f442916b14a71968a3743b3614a4c16778e1eb2af"
+  },
+  {
+    "source": "3차실험/Data/rmt_tables/table_1/configurations.csv",
+    "archive": "research_archive/exp3_snapshot/Data/rmt_tables/table_1/configurations.csv",
+    "sha256": "8a574160c014820ab8a3e26a6f28e41b572152eff8af7389bd361f26a74d5d49"
+  },
+  {
+    "source": "3차실험/Data/rmt_tables/table_1/production_rates.csv",
+    "archive": "research_archive/exp3_snapshot/Data/rmt_tables/table_1/production_rates.csv",
+    "sha256": "0adf3173e503514a2a719c18d9750837b6496ecbc3a87f0d2f586c4afcefc4b1"
+  },
+  {
+    "source": "3차실험/Data/rmt_tables/table_1/resource_requirements.csv",
+    "archive": "research_archive/exp3_snapshot/Data/rmt_tables/table_1/resource_requirements.csv",
+    "sha256": "f8035e492597b2aad9beeca6cc705be9fc9678bc185092bfb4c754842b8da1f6"
+  },
+  {
+    "source": "3차실험/exp_3/README.md",
+    "archive": "research_archive/exp3_snapshot/exp_3/README.md",
+    "sha256": "00951d779c70b3a6e5f42a5a0c9c62ce65da49270cec4f55eb23de50035f383b"
+  },
+  {
+    "source": "3차실험/exp_3/RUN_COMMANDS.md",
+    "archive": "research_archive/exp3_snapshot/exp_3/RUN_COMMANDS.md",
+    "sha256": "03b111ec8a8c97c7764c9f7e228b2d8ad9611dedf4c34bbb0960577de3344a1f"
+  },
+  {
+    "source": "3차실험/exp_3/demand_metadata.csv",
+    "archive": "research_archive/exp3_snapshot/exp_3/demand_metadata.csv",
+    "sha256": "1531fadec0448c0037f5219f32abb83f5cda82913b8e60ba85a752c8bfda5831"
+  },
+  {
+    "source": "3차실험/exp_3/manifest.csv",
+    "archive": "research_archive/exp3_snapshot/exp_3/manifest.csv",
+    "sha256": "427fe71156e414e5b3c84138a1d9703b62ce7adb4ffd0352bb732148ea5be5ea"
+  },
+  {
+    "source": "3차실험/exp_3/prepare.py",
+    "archive": "research_archive/exp3_snapshot/exp_3/prepare.py",
+    "sha256": "db014382f425a68890350618a91b7da14d2d24a92d680754b0bce171f8181ecb"
+  }
+]

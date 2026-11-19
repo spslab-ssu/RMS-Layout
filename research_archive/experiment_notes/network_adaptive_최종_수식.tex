@@ -1,0 +1,43 @@
+\documentclass[landscape,a4paper]{article}
+\usepackage[margin=12mm]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{graphicx}
+\usepackage{lmodern}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\abovedisplayskip}{2pt}
+\setlength{\belowdisplayskip}{2pt}
+
+\begin{document}
+
+\begin{equation*}
+\resizebox{\textwidth}{!}{$\displaystyle
+\min Z =
+\sum_{p\in P}\sum_{(j,l)\in F} C_jx_{pjl}
++\sum_{t\in T\setminus\{1\}}\sum_{p,q\in P}\sum_{(j,l)\in F}\sum_{(k,m)\in F}R_{jk}z_{pqtjlkm}
++\sum_{t\in T\setminus\{1\}}\sum_{p,q\in P:\,p\ne q}\sum_{(j,l)\in F}\sum_{(k,m)\in F}\gamma_{pq}z_{pqtjlkm}
++\sum_{t\in T}\sum_{(a,b)\in A}\sum_{p,q\in P}hD_{pq}f_{paqbt}
+$}
+\end{equation*}
+
+\begin{align*}
+\sum_{(j,l)\in F}x_{pjl}&\le 1\;\forall p\in P\\
+\sum_{(j,l)\in F}s_{pjlt}&\le 1\;\forall p\in P,\ t\in T\\
+x_{pjl}&=s_{pjl1}\;\forall p\in P,\ (j,l)\in F\\
+s_{qkmt}&=\sum_{p\in P}\sum_{(j,l)\in F}z_{pqtjlkm}\;\forall q\in P,\ (k,m)\in F,\ t>1\\
+s_{pjl(t-1)}&=\sum_{q\in P}\sum_{(k,m)\in F}z_{pqtjlkm}\;\forall p\in P,\ (j,l)\in F,\ t>1\\
+s_{pjlT_{\max}}&=e_{pjl}\;\forall p\in P,\ (j,l)\in F\\
+D_{pq}z_{pqtjlkm}&\le D^{\max}\;\forall(p,q,t,j,l,k,m)\in\mathcal Z\\
+v_{plt}&\le\sum_{j:(j,l)\in F}B_{jl}s_{pjlt}\;\forall p\in P,\ l\in L,\ t\in T\\
+\sum_{p,q\in P}f_{paqbt}&=Q_{abt}\;\forall(a,b)\in A,\ t\in T\\
+\sum_{q\in P}\sum_{a:(a,l)\in A}f_{qaplt}&=v_{plt}\;\forall p,l,t,\ l\ne l^{\mathrm{start}}\\
+\sum_{q\in P}\sum_{b:(l,b)\in A}f_{plqbt}&=v_{plt}\;\forall p,l,t,\ l\ne l^{\mathrm{end}}\\
+x_{pjl},s_{pjlt},z_{pqtjlkm},e_{pjl}&\in\{0,1\}\\
+v_{plt},f_{paqbt}&\ge0
+\end{align*}
+
+\[
+\mathcal Z=\left\{(p,q,t,j,l,k,m)\middle|p,q\in P,\ t\in T\setminus\{1\},\ (j,l),(k,m)\in F,\ \operatorname{machine}(j)=\operatorname{machine}(k),\ R_{jk}\text{ is defined}\right\}
+\]
+
+\end{document}

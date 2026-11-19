@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-label="Network adaptive model with color-matched objective and constraints">
+  <title>Network Adaptive Model: Color Matched Objective and Constraints</title>
+  <style>
+    .head { font-family:'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif; fill:#4f5358; font-weight:700; }
+    .section { font-family:'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif; fill:#ffffff; font-weight:700; }
+    .label { font-family:'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif; font-weight:700; }
+    .eq { font-family:'STIX Two Math','STIX Math','Cambria Math','Times New Roman',serif; fill:#111820; font-size:25px; }
+    .eqsm { font-family:'STIX Two Math','STIX Math','Cambria Math','Times New Roman',serif; fill:#111820; font-size:21px; }
+    .desc { font-family:'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif; fill:#263241; font-size:19px; }
+    .num { font-family:'STIX Two Math','STIX Math','Cambria Math','Times New Roman',serif; fill:#173b69; font-size:22px; }
+  </style>
+
+  <rect width="1920" height="1080" fill="#ffffff"/>
+  <rect x="16" y="32" width="365" height="62" fill="#505458"/>
+  <text x="50" y="78" class="section" font-size="42">03 해결방법</text>
+  <text x="1640" y="68" class="head" font-size="27">02. Modeling</text>
+  <line x1="1640" y1="88" x2="1820" y2="88" stroke="#9fc3e6" stroke-width="5"/>
+
+  <rect x="72" y="98" width="480" height="55" fill="#53616c"/>
+  <polygon points="552,98 612,98 552,153" fill="#53616c"/>
+  <text x="104" y="137" class="section" font-size="30">2. 목적함수 및 제약식</text>
+  <rect x="72" y="148" width="1776" height="875" fill="none" stroke="#aabadd" stroke-width="8"/>
+
+  <rect x="98" y="170" width="1725" height="218" fill="#ffffff" stroke="#b8c6df" stroke-width="5"/>
+  <rect x="98" y="170" width="190" height="43" fill="#53616c"/>
+  <polygon points="288,170 330,170 288,213" fill="#53616c"/>
+  <text x="111" y="201" class="section" font-size="25">목적함수</text>
+
+  <text x="113" y="278" class="eqsm">min Z = Σ C_j x_pjl + Σ R_jk z_pqtjlkm + Σ gamma_pq z_pqtjlkm + Σ h D_pq f_paqbt</text>
+  <line x1="180" y1="306" x2="410" y2="306" stroke="#4ca6df" stroke-width="5"/>
+  <line x1="565" y1="306" x2="820" y2="306" stroke="#5b68c7" stroke-width="5"/>
+  <line x1="985" y1="306" x2="1240" y2="306" stroke="#38a99d" stroke-width="5"/>
+  <line x1="1430" y1="306" x2="1690" y2="306" stroke="#a54ac3" stroke-width="5"/>
+  <text x="230" y="348" class="label" fill="#4ca6df" font-size="27">구매 비용</text>
+  <text x="625" y="348" class="label" fill="#5b68c7" font-size="27">재구성 비용</text>
+  <text x="1035" y="348" class="label" fill="#38a99d" font-size="27">위치이동 비용</text>
+  <text x="1480" y="348" class="label" fill="#a54ac3" font-size="27">자재운반 비용</text>
+
+  <rect x="98" y="412" width="1725" height="570" fill="#ffffff" stroke="#b8c6df" stroke-width="5"/>
+  <rect x="98" y="412" width="190" height="43" fill="#53616c"/>
+  <polygon points="288,412 330,412 288,455" fill="#53616c"/>
+  <text x="111" y="443" class="section" font-size="25">제약식</text>
+
+  <!-- left constraint column -->
+  <line x1="142" y1="492" x2="142" y2="612" stroke="#4ca6df" stroke-width="8"/>
+  <text x="163" y="500" class="label" fill="#4ca6df" font-size="22">구매·상태 제약</text>
+  <text x="163" y="540" class="eq">Σ x_pjl ≤ 1</text><text x="475" y="540" class="desc">구매 위치 중복 방지</text><text x="805" y="540" class="num">(1)</text>
+  <text x="163" y="582" class="eq">Σ s_pjlt ≤ 1</text><text x="475" y="582" class="desc">기간별 위치 점유 제한</text><text x="805" y="582" class="num">(2)</text>
+  <text x="163" y="624" class="eq">x_pjl = s_pjl1</text><text x="475" y="624" class="desc">구매 상태와 첫 기간 연결</text><text x="805" y="624" class="num">(3)</text>
+
+  <line x1="142" y1="668" x2="142" y2="820" stroke="#5b68c7" stroke-width="8"/>
+  <line x1="142" y1="668" x2="142" y2="820" stroke="#38a99d" stroke-width="3"/>
+  <text x="163" y="676" class="label" fill="#5b68c7" font-size="22">상태·위치 전이 제약</text>
+  <text x="163" y="718" class="eqsm">s_qkmt = Σ_p Σ_jl z_pqtjlkm</text><text x="560" y="718" class="desc">상태 Node 유입 보존</text><text x="805" y="718" class="num">(4)</text>
+  <text x="163" y="760" class="eqsm">s_pjl(t-1) = Σ_q Σ_km z_pqtjlkm</text><text x="560" y="760" class="desc">상태 Node 유출 보존</text><text x="805" y="760" class="num">(5)</text>
+  <text x="163" y="802" class="eq">s_pjlT = e_pjl</text><text x="560" y="802" class="desc">마지막 상태의 Sink 연결</text><text x="805" y="802" class="num">(6)</text>
+  <text x="163" y="850" class="desc" fill="#667487">z_pqtjlkm: p에서 q로 이동하는 transition Arc</text>
+
+  <!-- right constraint column -->
+  <line x1="980" y1="492" x2="980" y2="780" stroke="#a54ac3" stroke-width="8"/>
+  <text x="1002" y="500" class="label" fill="#a54ac3" font-size="22">생산·자재흐름 제약</text>
+  <text x="1002" y="548" class="eqsm">v_plt ≤ Σ_j B_jl s_pjlt</text><text x="1390" y="548" class="desc">생산능력 제한</text><text x="1770" y="548" class="num">(7)</text>
+  <text x="1002" y="596" class="eqsm">Σ_pq f_paqbt = Q_abt</text><text x="1390" y="596" class="desc">공정 간 수요 충족</text><text x="1770" y="596" class="num">(8)</text>
+  <text x="1002" y="644" class="eqsm">Σ_q Σ_a f_qaplt = v_plt</text><text x="1390" y="644" class="desc">공정 유입 흐름 보존</text><text x="1770" y="644" class="num">(9)</text>
+  <text x="1002" y="692" class="eqsm">Σ_q Σ_b f_plqbt = v_plt</text><text x="1390" y="692" class="desc">공정 유출 흐름 보존</text><text x="1770" y="692" class="num">(10)</text>
+  <text x="1002" y="740" class="eqsm">D_pq z_pqtjlkm ≤ D^max</text><text x="1390" y="740" class="desc">허용 이동거리 제한</text><text x="1770" y="740" class="num">(11)</text>
+  <line x1="980" y1="710" x2="980" y2="760" stroke="#38a99d" stroke-width="8"/>
+  <text x="1002" y="788" class="eqsm">x, s, z, e ∈ {0,1}</text><text x="1390" y="788" class="desc">이진변수 조건</text><text x="1770" y="788" class="num">(12)</text>
+  <text x="1002" y="836" class="eqsm">v, f ≥ 0</text><text x="1390" y="836" class="desc">연속변수 조건</text><text x="1770" y="836" class="num">(13)</text>
+
+  <text x="1002" y="856" class="desc" fill="#667487">생산·자재흐름 제약은 자재운반 비용과 연결</text>
+  <text x="1002" y="884" class="desc" fill="#667487">거리 제한: ∀(p,q,t,j,l,k,m)∈Z</text>
+  <text x="1002" y="914" class="desc" fill="#667487">공유자원 제약은 제외</text>
+
+  <line x1="98" y1="942" x2="1823" y2="942" stroke="#b8c6df" stroke-width="2"/>
+  <text x="116" y="969" class="desc">상태전이 제약은 재구성 비용과 위치이동 비용을 동시에 결정</text>
+  <text x="1780" y="969" class="label" fill="#08b9e8" font-size="23">08</text>
+</svg>
