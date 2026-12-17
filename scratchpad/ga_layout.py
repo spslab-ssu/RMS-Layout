@@ -615,11 +615,145 @@ def run_sa(pb, args, rng):
     return best, history, it
 
 
+# ── 휴리스틱: Urban(1993)식 쌍교환 최급강하법 ──
+def windows(pb):
+    """연속한 기간 묶음 전부. 묶음째 옮기면 뒤(또는 앞) 기간 운반비까지 함께 보게 된다 (Urban 의 예측 창)."""
+    T = pb.T
+    return [tuple(T[i:j]) for i in range(len(T)) for j in range(i + 1, len(T) + 1)]
+
+
+def neighbors(pb, ind):
+    """두 기계 위치 교환과 빈 칸으로 이동. 기계 구성·공정은 그대로 두고 위치만 바꾼다."""
+    n = len(ind.fleet)
+    for blk in windows(pb):
+        for a in range(n):
+            for b in range(a + 1, n):
+                yield ("s", blk, a, b)
+        free = set(pb.P)
+        for t in blk:
+            free -= {x[0] for x in ind.genes[t]}
+        for a in range(n):
+            for q in sorted(free):
+                yield ("m", blk, a, q)
+
+
+def apply_move(ind, mv):
+    kind, blk, a, x = mv
+    saved = {t: list(ind.genes[t]) for t in blk}
+    for t in blk:
+        g = ind.genes[t]
+        if kind == "s":
+            g[a], g[x] = (g[x][0], g[a][1], g[a][2]), (g[a][0], g[x][1], g[x][2])
+        else:
+            g[a] = (x, g[a][1], g[a][2])
+    return saved
+
+
+def run_pex(pb, args, rng):
+    """매 단계 모든 교환·이동을 평가해 가장 좋아지는 것 하나를 적용하고, 좋아지는 것이 없으면 멈춘다."""
+    t0 = time.time()
+    cur = from_solution(pb, args.network_dir) if args.init == "network" else None
+    while cur is None:                                   # 무작위 시작: SA와 같은 seed면 같은 시작해
+        cur = random_ind(pb, rng)
+    if args.init != "network":
+        repair(pb, cur, rng)
+    pb.evaluate(cur)
+    history = [(round(time.time() - t0, 2), round(cur.fit, 3))]
+    steps = 0
+    while time.time() - t0 < args.time:
+        base, best_mv, best_fit = cur.fit, None, cur.fit
+        for mv in neighbors(pb, cur):
+            saved = apply_move(cur, mv)
+            pb.evaluate(cur)
+            if cur.fit < best_fit - 1e-9:
+                best_mv, best_fit = mv, cur.fit
+            cur.genes.update(saved)
+        if best_mv is None:                              # 국소 최적: 더 좋아지는 이동이 없다
+            break
+        apply_move(cur, best_mv)
+        pb.evaluate(cur)
+        steps += 1
+        history.append((round(time.time() - t0, 2), round(cur.fit, 3)))
+    pb.evaluate(cur)
+    return cur, history, steps
+
+
+# ── SA 개선판 (Baykasoğlu & Gindy 2001, McKendall 외 2006 아이디어) ──
+def m_win_swap(pb, ind, rng):
+    """앞뒤 기간을 함께 바꾸는 교환 (look-ahead / look-back): 임의의 연속 기간 묶음."""
+    n = len(ind.fleet)
+    if n < 2:
+        return
+    a, b = rng.sample(range(n), 2)
+    apply_move(ind, ("s", rng.choice(windows(pb)), a, b))
+
+
+def m_win_move(pb, ind, rng):
+    blk = rng.choice(windows(pb))
+    free = set(pb.P)
+    for t in blk:
+        free -= {x[0] for x in ind.genes[t]}
+    if free:
+        apply_move(ind, ("m", blk, rng.randrange(len(ind.fleet)), rng.choice(sorted(free))))
+
+
+MUTS3 = [(m_win_swap, 0.30), (m_win_move, 0.30), (m_route, 0.20), (m_cfg, 0.12), (m_copy, 0.05), (m_drop, 0.02), (m_add, 0.01)]
+
+
+def neighbor(pb, ind, rng):
+    c = ind.clone()
+    mutate(pb, c, rng, MUTS3)
+    while rng.random() < 0.2:
+        mutate(pb, c, rng, MUTS3)
+    repair(pb, c, rng)
+    pb.evaluate(c)
+    return c
+
+
+def run_sa2(pb, args, rng):
+    """시작 온도를 수용률로 정하고(나빠지는 이동의 약 80%를 받아들이게), 정체되면 다시 데운다."""
+    t0 = time.time()
+    cur = from_solution(pb, args.network_dir)
+    repair(pb, cur, rng)
+    pb.evaluate(cur)
+    best = cur.clone()
+    pb.evaluate(best)
+    ups = [d for d in (neighbor(pb, cur, rng).fit - cur.fit for _ in range(200)) if 0 < d < 1e4]
+    temp0 = args.t0 if args.t0 else (sum(ups) / len(ups)) / -math.log(0.8) if ups else 0.003 * cur.fit
+    tf = max(args.tf, temp0 / 1000)
+    history = [(round(time.time() - t0, 2), round(best.fit, 3))]
+    it = since = 0
+    heat, heat_t, tau = 0.0, 0.0, 0.03 * args.time
+    while True:
+        el = time.time() - t0
+        if el >= args.time:
+            break
+        base = temp0 * (tf / temp0) ** (el / args.time)
+        temp = max(base, heat * math.exp(-(el - heat_t) / tau))
+        c = neighbor(pb, cur, rng)
+        d = c.fit - cur.fit
+        if d <= 0 or rng.random() < math.exp(-d / temp):
+            cur = c
+        it += 1
+        since += 1
+        if cur.fit < best.fit - 1e-9:
+            best = cur.clone()
+            pb.evaluate(best)
+            history.append((round(el, 2), round(best.fit, 3)))
+            since = 0
+        elif since >= args.restart:                       # 정체: 최선 해로 돌아가 다시 데운다
+            cur = best.clone()
+            pb.evaluate(cur)
+            heat, heat_t = 10 * base, el
+            since = 0
+    return best, history, it
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("cell")
     ap.add_argument("--check", help="저장된 해를 평가만 한다")
-    ap.add_argument("--algo", choices=["ga", "memetic", "sa"], default="ga")
+    ap.add_argument("--algo", choices=["ga", "memetic", "sa", "sa2", "pex"], default="ga")
     ap.add_argument("--data", help="데이터 폴더 (기본: adaptive_campaign/CELL/data)")
     ap.add_argument("--t0", type=float, default=None, help="SA 시작 온도 (기본: 시작해 비용의 0.3%%)")
     ap.add_argument("--tf", type=float, default=0.5, help="SA 끝 온도")
@@ -649,7 +783,8 @@ def main():
         args.network_dir = str(CAMPAIGN / args.cell / "off_solution")
     rng = random.Random(args.seed)
     t0 = time.time()
-    best, history, gen = (run_sa if args.algo == "sa" else run_ga)(pb, args, rng)
+    runner = {"sa": run_sa, "sa2": run_sa2, "pex": run_pex}.get(args.algo, run_ga)
+    best, history, gen = runner(pb, args, rng)
     OUT.mkdir(parents=True, exist_ok=True)
     name = "%s_%s_%s_s%d" % (args.cell, args.algo, args.init, args.seed)
     write_solution(pb, best, OUT / name)
